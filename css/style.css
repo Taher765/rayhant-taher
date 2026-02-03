@@ -1,0 +1,29 @@
+
+body {
+    font-family: "Cairo", sans-serif;
+
+}
+
+.index {
+    background-color: #333;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    line-height: 20;
+}
+
+
+.display {
+    display: none !important;
+}
+
+.completed  {
+    color : red !important;
+    text-decoration: line-through;
+}
+
+
